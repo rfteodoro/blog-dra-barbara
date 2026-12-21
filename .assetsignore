@@ -1,0 +1,8 @@
+# Arquivos que não devem ser publicados como assets do site.
+wrangler.jsonc
+README.md
+DEPLOY.md
+serve.ps1
+.git
+.gitignore
+.github/
