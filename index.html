@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dra. Bárbara — Saúde da Mulher</title>
+  <meta name="description" content="Conteúdo educativo sobre saúde da mulher: prevenção, ciclo menstrual, contracepção, menopausa e bem-estar. Informação que acolhe, cuidado que previne.">
+  <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#7a2e4d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="icons/logo.svg" alt="" width="36" height="36">
+        <span>Dra. Bárbara</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html" class="active">Início</a>
+        <a href="#artigos">Artigos</a>
+        <a href="guias.html">Guias</a>
+        <a href="sobre.html">Sobre</a>
+        <a class="btn btn-small" href="sobre.html#contato">Agendar consulta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Saúde da mulher, em todas as fases</p>
+          <h1>Informação que acolhe.<br>Cuidado que previne.</h1>
+          <p class="lead">Bem-vinda ao espaço da Dra. Bárbara. Aqui você encontra artigos, guias e vídeos curtos sobre prevenção, ciclo menstrual, contracepção, menopausa e bem-estar — em linguagem simples e de confiança.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#artigos">Ler artigos</a>
+            <a class="btn btn-ghost" href="guias.html">Guias para pacientes</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-circle">
+            <svg viewBox="0 0 200 200" role="presentation">
+              <g fill="#c06b8e" opacity=".85">
+                <ellipse cx="100" cy="52" rx="26" ry="40"/>
+                <ellipse cx="100" cy="52" rx="26" ry="40" transform="rotate(60 100 100)"/>
+                <ellipse cx="100" cy="52" rx="26" ry="40" transform="rotate(120 100 100)"/>
+                <ellipse cx="100" cy="52" rx="26" ry="40" transform="rotate(180 100 100)"/>
+                <ellipse cx="100" cy="52" rx="26" ry="40" transform="rotate(240 100 100)"/>
+                <ellipse cx="100" cy="52" rx="26" ry="40" transform="rotate(300 100 100)"/>
+              </g>
+              <circle cx="100" cy="100" r="26" fill="#7a2e4d"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="artigos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Artigos</h2>
+          <p>Leitura rápida sobre o que importa para a sua saúde.</p>
+        </div>
+        <div class="filters">
+          <div class="chips" id="chips" role="group" aria-label="Filtrar por tema"></div>
+          <label class="search">
+            <span class="sr-only">Buscar artigos</span>
+            <input type="search" id="busca" placeholder="Buscar por tema, ex.: menopausa…">
+          </label>
+        </div>
+        <div class="grid" id="lista-artigos"></div>
+        <p class="empty" id="vazio" hidden>Nenhum artigo encontrado para essa busca.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Guias para pacientes</h2>
+          <p>Materiais práticos para levar com você na consulta ou no dia a dia.</p>
+        </div>
+        <div class="guias-grid">
+          <a class="guia-card" href="guias.html#checkup">
+            <span class="guia-icon" aria-hidden="true">✓</span>
+            <h3>Check-up anual</h3>
+            <p>O que perguntar e quais exames costumam fazer parte.</p>
+          </a>
+          <a class="guia-card" href="guias.html#ciclo">
+            <span class="guia-icon" aria-hidden="true">✿</span>
+            <h3>Diário do ciclo</h3>
+            <p>Como anotar o que o seu médico precisa saber.</p>
+          </a>
+          <a class="guia-card" href="guias.html#consulta">
+            <span class="guia-icon" aria-hidden="true">☺</span>
+            <h3>Preparo da consulta</h3>
+            <p>Chegue tranquila: o que levar e o que esperar.</p>
+          </a>
+          <a class="guia-card" href="guias.html#alerta">
+            <span class="guia-icon" aria-hidden="true">!</span>
+            <h3>Sinais de alerta</h3>
+            <p>Quando procurar atendimento sem esperar.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Vídeos curtos</h2>
+          <p>Em breve: pílulas de 1 minuto sobre as dúvidas mais comuns.</p>
+        </div>
+        <div class="videos-grid">
+          <div class="video-card is-soon">
+            <span class="play" aria-hidden="true">▶</span>
+            <p>Como ler a bula do anticoncepcional</p>
+            <span class="soon">em breve</span>
+          </div>
+          <div class="video-card is-soon">
+            <span class="play" aria-hidden="true">▶</span>
+            <p>TPM x TDPM: qual a diferença?</p>
+            <span class="soon">em breve</span>
+          </div>
+          <div class="video-card is-soon">
+            <span class="play" aria-hidden="true">▶</span>
+            <p>Menopausa não é o fim de nada</p>
+            <span class="soon">em breve</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-teaser">
+      <div class="container about-inner">
+        <div class="avatar" aria-hidden="true">B</div>
+        <div>
+          <h2>Quem cuida de você</h2>
+          <p>Dra. Bárbara é médica com foco em saúde da mulher. Este espaço reúne o que ela mais gosta de fazer na consulta: explicar com calma, sem mito e sem tabu.</p>
+          <a class="btn btn-ghost" href="sobre.html">Conhecer mais</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section newsletter">
+      <div class="container newsletter-box">
+        <div>
+          <h2>Receba novidades</h2>
+          <p>Um e-mail por mês com os artigos novos. Sem spam.</p>
+        </div>
+        <form id="newsletter" class="newsletter-form">
+          <label class="sr-only" for="email">Seu e-mail</label>
+          <input type="email" id="email" placeholder="seu@email.com" required>
+          <button class="btn" type="submit">Quero receber</button>
+        </form>
+        <p id="newsletter-ok" class="ok" hidden>Obrigada! Abrimos seu app de e-mail para confirmar o cadastro.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="disclaimer">Este site tem caráter educativo e não substitui uma consulta médica. Em caso de sintomas, procure atendimento.</p>
+      <div class="footer-bottom">
+        <span>© 2026 Dra. Bárbara</span>
+        <nav aria-label="Rodapé">
+          <a href="index.html">Início</a>
+          <a href="guias.html">Guias</a>
+          <a href="sobre.html">Sobre</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/artigos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
