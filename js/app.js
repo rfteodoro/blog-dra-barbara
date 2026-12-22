@@ -22,7 +22,9 @@ const getArtigo = (id) => ARTIGOS.find((a) => a.id === id);
 
 const cardHTML = (a) => `
   <article class="card">
-    <div class="card-thumb ${thumbClass(a.categoria)}" aria-hidden="true">${a.categoria.charAt(0)}</div>
+    <div class="card-thumb ${a.imagem ? "" : thumbClass(a.categoria)}" aria-hidden="true">
+      ${a.imagem ? `<img src="${a.imagem}" alt="" loading="lazy">` : a.categoria.charAt(0)}
+    </div>
     <div class="card-body">
       <div class="card-meta">
         <span class="tag">${a.categoria}</span>

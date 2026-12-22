@@ -255,7 +255,9 @@ img { max-width: 100%; display: block; }
   font-size: 2.6rem;
   color: #fff;
   letter-spacing: .02em;
+  overflow: hidden;
 }
+.card-thumb img { width: 100%; height: 100%; object-fit: cover; }
 .card-thumb.c1 { background: linear-gradient(135deg, #c06b8e, #7a2e4d); }
 .card-thumb.c2 { background: linear-gradient(135deg, #d99ab4, #a4527a); }
 .card-thumb.c3 { background: linear-gradient(135deg, #b48ac2, #6d3a73); }

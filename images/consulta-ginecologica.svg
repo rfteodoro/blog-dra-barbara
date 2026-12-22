@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Ilustração: consultório acolhedor com poltrona e planta">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fdf3f7"/>
+      <stop offset="1" stop-color="#f8e0ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="640" cy="120" r="120" fill="#f1d0dd" opacity=".5"/>
+  <circle cx="130" cy="390" r="100" fill="#f1d0dd" opacity=".45"/>
+
+  <g>
+    <rect x="300" y="135" width="200" height="165" rx="26" fill="#c06b8e"/>
+    <rect x="270" y="205" width="44" height="100" rx="18" fill="#e7b7c9"/>
+    <rect x="486" y="205" width="44" height="100" rx="18" fill="#e7b7c9"/>
+    <rect x="285" y="245" width="230" height="62" rx="18" fill="#7a2e4d"/>
+    <rect x="308" y="303" width="16" height="42" rx="6" fill="#7a2e4d"/>
+    <rect x="476" y="303" width="16" height="42" rx="6" fill="#7a2e4d"/>
+    <rect x="338" y="172" width="72" height="58" rx="15" fill="#f3d3df" transform="rotate(-8 374 201)"/>
+  </g>
+
+  <g transform="translate(620 290)">
+    <path d="M0 40 q-32 -75 12 -118 q32 68 -12 118 z" fill="#c06b8e" opacity=".85"/>
+    <path d="M8 42 q40 -40 12 -92 q-40 44 -12 92 z" fill="#c06b8e" opacity=".6"/>
+    <rect x="-26" y="38" width="56" height="46" rx="9" fill="#7a2e4d"/>
+  </g>
+
+  <g transform="translate(170 235) rotate(-6)">
+    <rect width="74" height="100" rx="10" fill="#fff" stroke="#c06b8e" stroke-width="3"/>
+    <rect x="24" y="-9" width="26" height="17" rx="6" fill="#7a2e4d"/>
+    <line x1="15" y1="32" x2="59" y2="32" stroke="#e7b7c9" stroke-width="6" stroke-linecap="round"/>
+    <line x1="15" y1="52" x2="59" y2="52" stroke="#e7b7c9" stroke-width="6" stroke-linecap="round"/>
+    <line x1="15" y1="72" x2="46" y2="72" stroke="#e7b7c9" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

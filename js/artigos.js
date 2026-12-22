@@ -7,6 +7,7 @@
 const ARTIGOS = [
   {
     id: "exames-preventivos",
+    imagem: "images/exames-preventivos.svg",
     titulo: "Os exames preventivos que toda mulher deve conhecer",
     categoria: "Prevenção",
     data: "2026-12-15",
@@ -46,6 +47,7 @@ const ARTIGOS = [
   },
   {
     id: "anticoncepcional-mitos",
+    imagem: "images/anticoncepcional-mitos.svg",
     titulo: "Anticoncepcional: mitos e verdades que ainda confundem",
     categoria: "Contracepção",
     data: "2026-12-12",
@@ -81,6 +83,7 @@ const ARTIGOS = [
   },
   {
     id: "tpm-quando-investigar",
+    imagem: "images/tpm-quando-investigar.svg",
     titulo: "TPM ou algo mais? Quando vale investigar os sintomas",
     categoria: "Ciclo menstrual",
     data: "2026-12-08",
@@ -120,6 +123,7 @@ const ARTIGOS = [
   },
   {
     id: "menopausa",
+    imagem: "images/menopausa.svg",
     titulo: "Menopausa: o que muda no corpo e como se preparar",
     categoria: "Menopausa",
     data: "2026-12-10",
@@ -156,6 +160,7 @@ const ARTIGOS = [
   },
   {
     id: "hpv-vacina",
+    imagem: "images/hpv-vacina.svg",
     titulo: "HPV e vacina: o que você precisa saber",
     categoria: "Prevenção",
     data: "2026-12-05",
@@ -186,6 +191,7 @@ const ARTIGOS = [
   },
   {
     id: "consulta-ginecologica",
+    imagem: "images/consulta-ginecologica.svg",
     titulo: "Consulta ginecológica: como se preparar e o que esperar",
     categoria: "Bem-estar",
     data: "2026-12-01",
